@@ -68,7 +68,15 @@ import ApplicationForm from "@components/ApplicationForm.astro";
 
   <ApplicationForm
     formspreeAction="https://formspree.io/f/xojbrdro"
+    declineMessage={`Thank you for your interest. This role is for candidates with legal industry experience, so it's not the right fit based on your answer. Good news: we have an opening that doesn't require legal experience. Apply here instead: <a href="/apply/general-impact-assistant-no-legal-english" class="text-brand-gold underline hover:no-underline">General Impact Assistant (No Legal) &ndash; English</a>, or if you're bilingual in English and Spanish, <a href="/apply/general-impact-assistant-no-legal-bilingual" class="text-brand-gold underline hover:no-underline">General Impact Assistant (No Legal) &ndash; Bilingual</a>.`}
     screeningQuestions={[
+      {
+        label: "Do you have experience working in the legal industry?",
+        type: "single",
+        options: ["Yes", "No"],
+        required: true,
+        disqualifyOn: ["No"],
+      },
       {
         label: "Do you have experience with medical records retrieval, lien negotiation, or patient outreach?",
         type: "single",
