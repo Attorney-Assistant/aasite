@@ -1,0 +1,537 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="The Lead Score Playbook — Free Guide for Law Firm Owners"
+  description="Score every lead with four numbers and know exactly how hard to work it. Free 10-page playbook for law firm owners, plus a free 20-minute Stuff You Hate Audit."
+  noindex={true}
+  schema={{
+    "@type": "WebPage",
+    "name": "The Lead Score Playbook",
+    "description": "A free lead-scoring playbook for law firm owners, with a free Stuff You Hate Audit booking.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Attorney Assistant"
+    }
+  }}
+>
+
+  <!-- ══════════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════════ -->
+  <section class="relative overflow-hidden bg-brand-950 min-h-[90vh] flex items-center">
+    <div class="absolute inset-0 bg-gradient-to-br from-brand-navy via-brand-900 to-brand-950"></div>
+    <div class="lp-orb lp-orb--1" aria-hidden="true"></div>
+    <div class="lp-orb lp-orb--2" aria-hidden="true"></div>
+    <div class="lp-orb lp-orb--3" aria-hidden="true"></div>
+    <div class="grain-overlay"></div>
+
+    <div class="absolute inset-0 z-[1] opacity-[0.03]" aria-hidden="true">
+      <div class="absolute inset-0" style="background-image: linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px); background-size: 60px 60px;"></div>
+    </div>
+
+    <div class="container-wide relative z-10 py-20 lg:py-28">
+      <div class="grid md:grid-cols-2 gap-12 lg:gap-16 items-start">
+        <div class="reveal">
+          <div class="mb-5">
+            <span class="lp-pulse-badge">
+              <span class="lp-pulse-dot"></span>
+              You've Got The Lead Score Playbook
+            </span>
+          </div>
+          <h1 class="text-display-md md:text-display-lg lg:text-display-xl font-heading text-white leading-tight mb-5">
+            Now let's <span class="text-gradient-gold">put it to work.</span>
+          </h1>
+          <p class="text-lg md:text-xl text-gray-300 mb-6 leading-relaxed">
+            Score every lead. Know how hard to work it.
+          </p>
+          <p class="text-base text-gray-400 mb-8 leading-relaxed">
+            A rear-end crash with a broken arm and a blank web form should not get the same two calls. Your playbook gives your team four numbers and a call count for each. Book The Stuff You Hate Audit and we'll help you put it to work in your firm.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 mb-4">
+            <a href="#book-now" class="btn-primary btn-lg group inline-flex">
+              Book The Stuff You Hate Audit
+              <svg class="w-5 h-5 transition-transform duration-200 group-hover:translate-x-0.5" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+              </svg>
+            </a>
+          </div>
+          <div class="mb-10">
+            <a href="https://hubs.ly/Q04GHv1B0" target="_blank" rel="noopener" class="text-sm text-gray-400 hover:text-brand-gold underline underline-offset-4 decoration-gray-600 hover:decoration-brand-gold transition-colors">
+              Don't have the playbook yet? Get your copy &rarr;
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4 text-sm text-gray-400">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /></svg>
+              Free &mdash; 20 minutes
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /></svg>
+              No commitment
+            </div>
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /></svg>
+              Built inside a working law firm
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking Widget -->
+        <div class="bg-white rounded-2xl p-1 shadow-2xl ring-1 ring-white/10 reveal lp-widget-glow" style="transition-delay: 150ms" id="book-now">
+          <div class="bg-white rounded-xl p-4 md:p-5">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="featured-icon featured-icon-md featured-icon-gold">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" /></svg>
+              </div>
+              <div>
+                <h2 class="text-lg font-heading text-gray-900">Book The Stuff You Hate Audit</h2>
+                <p class="text-xs text-gray-500">Free &mdash; 20 minutes</p>
+              </div>
+            </div>
+            <div class="meetings-iframe-container" data-src="https://meet.attorneyassistant.com/meetings/attorney-assistant/magnet-the-lead-score-playbook?embed=true"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 lp-scroll-hint" aria-hidden="true">
+      <div class="w-6 h-10 rounded-full border-2 border-white/20 flex justify-center pt-2">
+        <div class="w-1 h-2.5 bg-brand-gold rounded-full lp-scroll-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       THE IDEA
+  ═══════════════════════════════════════════════ -->
+  <section class="relative overflow-hidden bg-gray-950 lp-section-lg">
+    <div class="absolute inset-0">
+      <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-gold/5 rounded-full blur-[120px]"></div>
+      <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-red-500/3 rounded-full blur-[100px]"></div>
+    </div>
+    <div class="grain-overlay"></div>
+
+    <div class="container-wide relative z-10">
+      <div class="text-center mb-12 reveal">
+        <span class="badge bg-brand-gold/15 text-brand-gold border-brand-gold/20 mb-4">The Idea</span>
+        <h2 class="text-display-sm md:text-display-md font-heading text-white mb-4">
+          Four numbers. Ten seconds.
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal mb-8 max-w-4xl mx-auto">
+        <div class="lp-score-tile lp-score-tile--100">
+          <div class="lp-score-tile-num">100</div>
+          <p class="lp-score-tile-label">The fact pattern you want.</p>
+        </div>
+        <div class="lp-score-tile">
+          <div class="lp-score-tile-num">75</div>
+          <p class="lp-score-tile-label">Nothing against it.</p>
+        </div>
+        <div class="lp-score-tile lp-score-tile--amber">
+          <div class="lp-score-tile-num">33</div>
+          <p class="lp-score-tile-label">Something you don't want, not confirmed.</p>
+        </div>
+        <div class="lp-score-tile lp-score-tile--dark">
+          <div class="lp-score-tile-num">0</div>
+          <p class="lp-score-tile-label">Confirmed.</p>
+        </div>
+      </div>
+
+      <p class="text-center text-lg text-gray-400 reveal">The score tells your team how many times to call.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       WHAT'S INSIDE
+  ═══════════════════════════════════════════════ -->
+  <section class="relative overflow-hidden bg-white lp-section-lg">
+    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-red-500 via-brand-gold to-brand-blue"></div>
+    <div class="container-wide">
+      <div class="text-center mb-12 reveal">
+        <span class="badge bg-brand-navy/10 text-brand-navy border-brand-navy/15 mb-4">What's Inside</span>
+        <h2 class="text-display-sm md:text-display-md font-heading text-gray-900 mb-4">
+          Ten pages. One system.
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        <div class="flex gap-4 p-5 rounded-xl bg-gray-50 border border-gray-100">
+          <div class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-navy/10 flex items-center justify-center text-brand-navy font-heading font-bold">1</div>
+          <div>
+            <h3 class="font-heading text-gray-900 mb-1">The Lead I Want Score</h3>
+            <p class="text-sm text-gray-500">Four scores, with a real example of each.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 p-5 rounded-xl bg-gray-50 border border-gray-100">
+          <div class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-navy/10 flex items-center justify-center text-brand-navy font-heading font-bold">2</div>
+          <div>
+            <h3 class="font-heading text-gray-900 mb-1">Write your own rules</h3>
+            <p class="text-sm text-gray-500">A fill-in page for your 100 and your "do not want" list, with examples for five practice areas.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 p-5 rounded-xl bg-gray-50 border border-gray-100">
+          <div class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-navy/10 flex items-center justify-center text-brand-navy font-heading font-bold">3</div>
+          <div>
+            <h3 class="font-heading text-gray-900 mb-1">Prioritize by score</h3>
+            <p class="text-sm text-gray-500">Call 100s 15 times or more. Call 75s 8 times. Call 33s 5 times. Stop calling 0s.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 p-5 rounded-xl bg-gray-50 border border-gray-100">
+          <div class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-navy/10 flex items-center justify-center text-brand-navy font-heading font-bold">4</div>
+          <div>
+            <h3 class="font-heading text-gray-900 mb-1">The score moves</h3>
+            <p class="text-sm text-gray-500">When to rescore, and who decides a 0.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 p-5 rounded-xl bg-gray-50 border border-gray-100">
+          <div class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-navy/10 flex items-center justify-center text-brand-navy font-heading font-bold">5</div>
+          <div>
+            <h3 class="font-heading text-gray-900 mb-1">Measure your people</h3>
+            <p class="text-sm text-gray-500">See who signs the leads you want.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 p-5 rounded-xl bg-gray-50 border border-gray-100">
+          <div class="flex-shrink-0 w-10 h-10 rounded-full bg-brand-navy/10 flex items-center justify-center text-brand-navy font-heading font-bold">6</div>
+          <div>
+            <h3 class="font-heading text-gray-900 mb-1">Your team scorecard</h3>
+            <p class="text-sm text-gray-500">A monthly page you can print and fill in.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       PREVIEW
+  ═══════════════════════════════════════════════ -->
+  <section class="relative overflow-hidden bg-gray-950 lp-section-lg">
+    <div class="absolute inset-0">
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-brand-gold/5 rounded-full blur-[120px]"></div>
+    </div>
+    <div class="grain-overlay"></div>
+
+    <div class="container-wide relative z-10">
+      <div class="text-center mb-10 reveal">
+        <span class="badge bg-brand-gold/15 text-brand-gold border-brand-gold/20 mb-4">Preview</span>
+        <h2 class="text-display-sm md:text-display-md font-heading text-white mb-4">
+          Who is your best intake person?
+        </h2>
+        <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-bold bg-white/10 text-white/70 border border-white/10">
+          Example &middot; numbers for illustration
+        </span>
+      </div>
+
+      <div class="max-w-2xl mx-auto reveal mb-8 overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="border-b border-white/10">
+              <th class="text-left py-3 px-3 text-xs font-bold text-gray-400 uppercase tracking-wider">Intake Agent</th>
+              <th class="text-left py-3 px-3 text-xs font-bold text-gray-400 uppercase tracking-wider">Overall Conversion</th>
+              <th class="text-left py-3 px-3 text-xs font-bold text-gray-400 uppercase tracking-wider">Conversion On Leads You Want</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-white/10">
+              <td class="py-3 px-3 text-white font-heading">Agent A</td>
+              <td class="py-3 px-3 text-white font-heading text-lg">22%</td>
+              <td class="py-3 px-3 text-white font-heading text-lg">9%</td>
+            </tr>
+            <tr class="border-b border-white/10 bg-brand-gold/10">
+              <td class="py-3 px-3 text-white font-heading">Agent B</td>
+              <td class="py-3 px-3 text-white font-heading text-lg">15%</td>
+              <td class="py-3 px-3 text-brand-gold font-heading text-lg">31%</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-3 text-white font-heading">Agent C</td>
+              <td class="py-3 px-3 text-white font-heading text-lg">18%</td>
+              <td class="py-3 px-3 text-white font-heading text-lg">24%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="text-center text-lg text-gray-400 max-w-xl mx-auto mb-10 reveal">The best overall number can hide the worst results on the leads you want.</p>
+
+      <div class="text-center reveal">
+        <a href="#book-now" class="btn-primary btn-lg group inline-flex">
+          Book The Stuff You Hate Audit
+          <svg class="w-5 h-5 transition-transform duration-200 group-hover:translate-x-0.5" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       WHY US
+  ═══════════════════════════════════════════════ -->
+  <section class="relative overflow-hidden bg-gray-50 lp-section-lg">
+    <div class="container-wide">
+      <div class="text-center mb-12 reveal">
+        <span class="badge bg-brand-navy/10 text-brand-navy border-brand-navy/15 mb-4">Why Us</span>
+        <h2 class="text-display-sm md:text-display-md font-heading text-gray-900 mb-4">
+          Staffing. Human-in-the-loop AI. Never autopilot.
+        </h2>
+        <p class="text-lg text-gray-500 max-w-2xl mx-auto">
+          Attorney Assistant places trained people inside law firms. Frontline gives you on-demand human coverage, inbound and outbound. Staffline gives you permanent staff in your firm. Run one, or run both as one system.
+        </p>
+      </div>
+
+      <div class="lp-rule-box max-w-3xl mx-auto reveal">
+        <span class="lp-rule-box-label">Built Here First</span>
+        <p class="text-base font-semibold text-gray-900">
+          Our team was built inside Ethen Ostroff Law, signing hundreds of cases a month, before we offered it to other firms. You get a trained person, and you'll still need to train them on how your firm does things.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       BOOK THE AUDIT
+  ═══════════════════════════════════════════════ -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-brand-navy via-brand-800 to-brand-navy grain-overlay">
+    <div class="absolute inset-0">
+      <div class="absolute top-20 left-1/4 w-96 h-96 bg-brand-gold/15 rounded-full blur-3xl lp-float-slow"></div>
+      <div class="absolute bottom-10 right-1/3 w-80 h-80 bg-brand-blue/15 rounded-full blur-3xl lp-float-slow-reverse"></div>
+    </div>
+    <div class="container-wide relative py-20 md:py-28">
+      <div class="max-w-3xl mx-auto text-center reveal">
+        <span class="badge bg-white/10 text-white/80 border-white/10 mb-6">Your Next Step</span>
+        <h2 class="text-display-sm md:text-display-lg font-heading text-white mb-6">
+          Want us to <span class="text-gradient-gold">score your intake?</span>
+        </h2>
+        <div class="divider-gold-center mb-8"></div>
+        <p class="text-xl text-white/60 mb-10">
+          The Stuff You Hate Audit is free and takes 20 minutes of your time. We score three leaks: Intake, Follow-up, and Back office. You keep the leak map whether or not you ever work with us.
+        </p>
+        <div class="flex flex-col items-center gap-5">
+          <a href="#book-now" class="btn-primary btn-lg group inline-flex text-lg px-10 py-4">
+            Book The Stuff You Hate Audit
+            <svg class="w-5 h-5 transition-transform duration-200 group-hover:translate-x-0.5" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="mt-12 flex items-center justify-center gap-3 text-sm text-white/50">
+          <div class="flex items-center gap-0.5">
+            <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-brand-gold" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+          </div>
+          <span>4.9 Google Rating</span>
+          <span class="text-white/30">&middot;</span>
+          <span>5,000+ clients served</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HubSpot Meetings Embed Script -->
+  <script is:inline>
+    window.__hsGeoReady.then(function(allowed) {
+      if (allowed) {
+        var s = document.createElement("script");
+        s.src = "https://static.hsappstatic.net/MeetingsEmbed/ex/MeetingsEmbedCode.js";
+        document.head.appendChild(s);
+      } else {
+        document.querySelectorAll(".meetings-iframe-container").forEach(function(el) {
+          el.innerHTML = '<div style="padding:2rem;text-align:center;color:#667085;font-size:0.875rem;border:1px solid #e5e7eb;border-radius:0.75rem;background:#f9fafb;"><p style="margin:0;">This form is not available from your location.</p><p style="margin:0.75rem 0 0;font-size:0.8rem;">If you are seeking employment, please visit <a href="/careers" style="color:#f9a62d;text-decoration:underline;">attorneyassistant.com/careers</a> or email <a href="mailto:talent@attorneyassistant.com" style="color:#f9a62d;text-decoration:underline;">talent@attorneyassistant.com</a></p></div>';
+        });
+      }
+    });
+  </script>
+
+  <style>
+    .meetings-iframe-container iframe {
+      background: #ffffff !important;
+    }
+    .meetings-iframe-container {
+      background: #ffffff !important;
+    }
+
+    .lp-section-lg {
+      padding: 5rem 0;
+    }
+    @media (min-width: 768px) {
+      .lp-section-lg { padding: 6.5rem 0; }
+    }
+
+    .lp-orb {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      will-change: transform;
+      z-index: 1;
+    }
+    .lp-orb--1 {
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(circle, rgba(81,166,220,0.35) 0%, rgba(81,166,220,0) 70%);
+      top: -30%;
+      right: -15%;
+      animation: lpFloat1 10s ease-in-out infinite;
+    }
+    .lp-orb--2 {
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(249,166,45,0.3) 0%, rgba(249,166,45,0) 70%);
+      bottom: -20%;
+      left: -8%;
+      animation: lpFloat2 12s ease-in-out infinite;
+    }
+    .lp-orb--3 {
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(249,166,45,0.15) 0%, rgba(249,166,45,0) 70%);
+      top: 40%;
+      left: 35%;
+      animation: lpFloat3 14s ease-in-out infinite;
+    }
+    @keyframes lpFloat1 {
+      0% { transform: translate(0, 0) scale(1); }
+      20% { transform: translate(-100px, 50px) scale(1.25); }
+      40% { transform: translate(-30px, -60px) scale(0.85); }
+      60% { transform: translate(80px, 25px) scale(1.15); }
+      80% { transform: translate(30px, -40px) scale(0.9); }
+      100% { transform: translate(0, 0) scale(1); }
+    }
+    @keyframes lpFloat2 {
+      0% { transform: translate(0, 0) scale(1); }
+      25% { transform: translate(90px, -45px) scale(1.3); }
+      50% { transform: translate(30px, 60px) scale(0.8); }
+      75% { transform: translate(-60px, -20px) scale(1.15); }
+      100% { transform: translate(0, 0) scale(1); }
+    }
+    @keyframes lpFloat3 {
+      0% { transform: translate(0, 0) scale(1); }
+      33% { transform: translate(-40px, 30px) scale(1.2); }
+      66% { transform: translate(50px, -40px) scale(0.9); }
+      100% { transform: translate(0, 0) scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lp-orb, .lp-float-slow, .lp-float-slow-reverse, .lp-scroll-dot { animation: none !important; }
+    }
+
+    .lp-pulse-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.375rem 0.875rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      background: rgba(249,166,45,0.1);
+      color: #f9a62d;
+      border: 1px solid rgba(249,166,45,0.2);
+      backdrop-filter: blur(8px);
+    }
+    .lp-pulse-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #f9a62d;
+      animation: lpPulse 2s ease-in-out infinite;
+    }
+    @keyframes lpPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+
+    .lp-widget-glow {
+      background: linear-gradient(135deg, rgba(249,166,45,0.3), rgba(81,166,220,0.3), rgba(249,166,45,0.3));
+      background-size: 200% 200%;
+      animation: lpGlow 4s ease-in-out infinite;
+    }
+    @keyframes lpGlow {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    .lp-scroll-hint { animation: lpFadeInUp 1s ease 1.5s both; }
+    @keyframes lpFadeInUp {
+      from { opacity: 0; transform: translate(-50%, 10px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+    .lp-scroll-dot {
+      animation: lpScrollBounce 1.5s ease-in-out infinite;
+    }
+    @keyframes lpScrollBounce {
+      0%, 100% { transform: translateY(0); opacity: 1; }
+      50% { transform: translateY(8px); opacity: 0.3; }
+    }
+
+    .lp-rule-box {
+      background: #fdf6ec;
+      border: 1px solid rgba(249,166,45,0.3);
+      border-radius: 14px;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    .lp-rule-box-label {
+      font-size: 0.6875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #f9a62d;
+      margin-bottom: 0.375rem;
+      display: block;
+    }
+
+    .lp-float-slow {
+      animation: lpFloatSlow 8s ease-in-out infinite;
+    }
+    .lp-float-slow-reverse {
+      animation: lpFloatSlowReverse 10s ease-in-out infinite;
+    }
+    @keyframes lpFloatSlow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-30px); }
+    }
+    @keyframes lpFloatSlowReverse {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(25px); }
+    }
+
+    /* Score tiles */
+    .lp-score-tile {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 16px;
+    }
+    .lp-score-tile-num {
+      font-family: 'Sora', -apple-system, 'Segoe UI', sans-serif;
+      font-size: 2.75rem;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1;
+      margin-bottom: 0.75rem;
+    }
+    .lp-score-tile-label {
+      font-size: 0.8125rem;
+      color: rgba(255,255,255,0.55);
+      line-height: 1.4;
+    }
+    .lp-score-tile--100 {
+      background: linear-gradient(135deg, rgba(249,166,45,0.15), rgba(249,166,45,0.03));
+      border-color: rgba(249,166,45,0.35);
+    }
+    .lp-score-tile--100 .lp-score-tile-num { color: #f9a62d; }
+    .lp-score-tile--amber .lp-score-tile-num { color: #fbbf24; }
+    .lp-score-tile--dark {
+      background: rgba(0,0,0,0.3);
+      border-color: rgba(255,255,255,0.12);
+    }
+  </style>
+
+</BaseLayout>
