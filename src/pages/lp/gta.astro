@@ -1,0 +1,395 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Main Mission: Practice Law — Book a Discovery Call"
+  description="Everything else is a side quest. Book a discovery call and get a dedicated team member who handles the records requests, inbox, calendar, CRM cleanup, and file opening, so you can practice law."
+  noindex={true}
+  schema={{
+    "@type": "WebPage",
+    "name": "Main Mission: Practice Law",
+    "description": "A discovery call for law firm owners who want their admin work handled by a dedicated staff member.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Attorney Assistant"
+    }
+  }}
+>
+
+  <!-- ══════════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════════ -->
+  <section class="gta-hero relative overflow-hidden min-h-[90vh] flex items-center">
+    <div class="gta-sunset"></div>
+    <div class="gta-skyline" aria-hidden="true"></div>
+    <div class="grain-overlay"></div>
+
+    <div class="container-wide relative z-10 py-20 lg:py-28">
+      <div class="grid md:grid-cols-2 gap-12 lg:gap-16 items-start">
+        <div class="reveal">
+          <div class="mb-6">
+            <span class="gta-badge">
+              <span class="gta-badge-dot"></span>
+              New Mission Available
+            </span>
+          </div>
+          <h1 class="gta-title text-4xl md:text-5xl lg:text-6xl leading-none mb-5">
+            Main Mission:<br/><span class="gta-title-accent">Practice Law.</span>
+          </h1>
+          <p class="text-lg md:text-xl text-white/80 mb-6 leading-relaxed font-semibold">
+            Everything else is a side quest.
+          </p>
+          <p class="text-base text-white/60 mb-8 leading-relaxed">
+            Records requests. Inbox. Calendar. CRM cleanup. File opening. None of it is why you went to law school, and all of it is eating your week. Book a discovery call and we'll show you how a dedicated team member takes the side quests off your plate.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="#book-now" class="gta-btn group inline-flex">
+              Start The Mission
+              <svg class="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+              </svg>
+            </a>
+          </div>
+          <p class="text-xs text-white/40 mt-4">It's a discovery call. No controller needed.</p>
+        </div>
+
+        <!-- Booking Widget -->
+        <div class="gta-widget-frame reveal" style="transition-delay: 150ms" id="book-now">
+          <div class="bg-white rounded-xl p-4 md:p-5">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="featured-icon featured-icon-md featured-icon-gold">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" /></svg>
+              </div>
+              <div>
+                <h2 class="text-lg font-heading text-gray-900">Start The Mission</h2>
+                <p class="text-xs text-gray-500">Free discovery call</p>
+              </div>
+            </div>
+            <div class="meetings-iframe-container" data-src="https://meet.attorneyassistant.com/meetings/attorney-assistant/gta?embed=true"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 lp-scroll-hint" aria-hidden="true">
+      <div class="w-6 h-10 rounded-full border-2 border-white/30 flex justify-center pt-2">
+        <div class="w-1 h-2.5 bg-white rounded-full lp-scroll-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       SIDE QUESTS
+  ═══════════════════════════════════════════════ -->
+  <section class="relative overflow-hidden bg-gray-950 lp-section-lg">
+    <div class="absolute inset-0">
+      <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-gold/5 rounded-full blur-[120px]"></div>
+    </div>
+    <div class="grain-overlay"></div>
+
+    <div class="container-wide relative z-10">
+      <div class="text-center mb-12 reveal">
+        <span class="gta-badge gta-badge--static mb-4">Side Quests</span>
+        <h2 class="gta-title text-2xl md:text-3xl text-white mb-4">The stuff that isn't practicing law.</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5 reveal max-w-5xl mx-auto">
+        <div class="gta-quest-tile">
+          <svg class="w-7 h-7 text-brand-gold mb-3" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" /></svg>
+          <h3 class="font-heading text-white text-sm mb-1">Records Requests</h3>
+          <p class="text-xs text-gray-400">Chasing providers for pages you need weeks ago.</p>
+        </div>
+        <div class="gta-quest-tile">
+          <svg class="w-7 h-7 text-brand-gold mb-3" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+          <h3 class="font-heading text-white text-sm mb-1">Inbox</h3>
+          <p class="text-xs text-gray-400">Three hundred unread, forty that actually matter.</p>
+        </div>
+        <div class="gta-quest-tile">
+          <svg class="w-7 h-7 text-brand-gold mb-3" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" /></svg>
+          <h3 class="font-heading text-white text-sm mb-1">Calendar</h3>
+          <p class="text-xs text-gray-400">Rescheduling the reschedule of a reschedule.</p>
+        </div>
+        <div class="gta-quest-tile">
+          <svg class="w-7 h-7 text-brand-gold mb-3" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" /></svg>
+          <h3 class="font-heading text-white text-sm mb-1">CRM Cleanup</h3>
+          <p class="text-xs text-gray-400">Duplicate contacts and stages nobody updated.</p>
+        </div>
+        <div class="gta-quest-tile">
+          <svg class="w-7 h-7 text-brand-gold mb-3" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9.776c.112-.017.227-.026.344-.026h15.812c.117 0 .232.009.344.026m-16.5 0a2.25 2.25 0 00-1.883 2.542l.857 6a2.25 2.25 0 002.227 1.932H19.05a2.25 2.25 0 002.227-1.932l.857-6a2.25 2.25 0 00-1.883-2.542m-16.5 0V6A2.25 2.25 0 016 3.75h3.879a1.5 1.5 0 011.06.44l2.122 2.12a1.5 1.5 0 001.06.44H18A2.25 2.25 0 0120.25 9v.776" /></svg>
+          <h3 class="font-heading text-white text-sm mb-1">File Opening</h3>
+          <p class="text-xs text-gray-400">Same twelve steps, every single new matter.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       TUTORIAL LEVEL
+  ═══════════════════════════════════════════════ -->
+  <section class="relative overflow-hidden bg-white lp-section-lg">
+    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-pink-500 via-brand-gold to-purple-500"></div>
+    <div class="container-wide">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div class="reveal">
+          <span class="badge bg-brand-navy/10 text-brand-navy border-brand-navy/15 mb-4">Tutorial Level</span>
+          <h2 class="text-display-sm md:text-display-md font-heading text-gray-900 mb-5 leading-tight">
+            You show them how your firm works.
+          </h2>
+          <p class="text-lg text-gray-500 leading-relaxed mb-4">
+            Once. You walk a trained person through your process the same way you'd walk a new hire through it on day one.
+          </p>
+          <p class="text-base text-gray-500 leading-relaxed">
+            After that, they run it. Records requests get followed up on. The inbox gets triaged. The calendar stays current. That's the whole tutorial.
+          </p>
+        </div>
+
+        <div class="reveal space-y-4" style="transition-delay: 150ms">
+          <div class="flex items-center gap-4 p-4 rounded-xl bg-gray-50 border border-gray-100">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-green-100 flex items-center justify-center">
+              <svg class="w-5 h-5 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /></svg>
+            </div>
+            <p class="text-gray-800 font-medium">Walk through your intake process once</p>
+          </div>
+          <div class="flex items-center gap-4 p-4 rounded-xl bg-gray-50 border border-gray-100">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-green-100 flex items-center justify-center">
+              <svg class="w-5 h-5 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /></svg>
+            </div>
+            <p class="text-gray-800 font-medium">Show them your systems and templates</p>
+          </div>
+          <div class="flex items-center gap-4 p-4 rounded-xl bg-gray-50 border border-gray-100">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-green-100 flex items-center justify-center">
+              <svg class="w-5 h-5 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd" /></svg>
+            </div>
+            <p class="text-gray-800 font-medium">They take it from there</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       NEW CREW MEMBER UNLOCKED
+  ═══════════════════════════════════════════════ -->
+  <section class="gta-hero relative overflow-hidden lp-section-lg">
+    <div class="gta-sunset gta-sunset--alt"></div>
+    <div class="grain-overlay"></div>
+
+    <div class="container-wide relative z-10 text-center">
+      <div class="reveal">
+        <span class="gta-badge gta-badge--static mb-6">Achievement Unlocked</span>
+        <h2 class="gta-title text-3xl md:text-5xl text-white mb-10">New Crew Member Unlocked</h2>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-5 max-w-3xl mx-auto reveal" style="transition-delay: 100ms">
+        <div class="gta-stat-chip">
+          <svg class="w-6 h-6 text-brand-gold mx-auto mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+          <p class="font-heading text-white">40 Hours A Week</p>
+        </div>
+        <div class="gta-stat-chip">
+          <svg class="w-6 h-6 text-brand-gold mx-auto mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" /></svg>
+          <p class="font-heading text-white">Your Firm Only</p>
+        </div>
+        <div class="gta-stat-chip">
+          <svg class="w-6 h-6 text-brand-gold mx-auto mb-2" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" /></svg>
+          <p class="font-heading text-white">Never Shared</p>
+        </div>
+      </div>
+
+      <p class="text-white/60 max-w-xl mx-auto mt-10 reveal" style="transition-delay: 150ms">
+        A dedicated Staffline team member, placed in your firm, trained on your process. Not a shared pool, not a rotating cast. One person who shows up for your firm every day.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════
+       READY TO PLAY
+  ═══════════════════════════════════════════════ -->
+  <section class="relative overflow-hidden bg-gray-950 grain-overlay">
+    <div class="container-wide relative py-20 md:py-28">
+      <div class="max-w-2xl mx-auto text-center reveal">
+        <h2 class="gta-title text-3xl md:text-5xl text-white mb-6">Ready To Play?</h2>
+        <div class="divider-gold-center mb-8"></div>
+        <a href="#book-now" class="gta-btn gta-btn--lg group inline-flex">
+          Start The Mission
+          <svg class="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" />
+          </svg>
+        </a>
+        <p class="text-sm text-white/40 mt-5">It's a discovery call. No controller needed.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HubSpot Meetings Embed Script -->
+  <script is:inline>
+    window.__hsGeoReady.then(function(allowed) {
+      if (allowed) {
+        var s = document.createElement("script");
+        s.src = "https://static.hsappstatic.net/MeetingsEmbed/ex/MeetingsEmbedCode.js";
+        document.head.appendChild(s);
+      } else {
+        document.querySelectorAll(".meetings-iframe-container").forEach(function(el) {
+          el.innerHTML = '<div style="padding:2rem;text-align:center;color:#667085;font-size:0.875rem;border:1px solid #e5e7eb;border-radius:0.75rem;background:#f9fafb;"><p style="margin:0;">This form is not available from your location.</p><p style="margin:0.75rem 0 0;font-size:0.8rem;">If you are seeking employment, please visit <a href="/careers" style="color:#f9a62d;text-decoration:underline;">attorneyassistant.com/careers</a> or email <a href="mailto:talent@attorneyassistant.com" style="color:#f9a62d;text-decoration:underline;">talent@attorneyassistant.com</a></p></div>';
+        });
+      }
+    });
+  </script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+    .meetings-iframe-container iframe {
+      background: #ffffff !important;
+    }
+    .meetings-iframe-container {
+      background: #ffffff !important;
+    }
+
+    .lp-section-lg {
+      padding: 5rem 0;
+    }
+    @media (min-width: 768px) {
+      .lp-section-lg { padding: 6.5rem 0; }
+    }
+
+    .lp-scroll-hint { animation: gtaFadeInUp 1s ease 1.5s both; }
+    @keyframes gtaFadeInUp {
+      from { opacity: 0; transform: translate(-50%, 10px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+    .lp-scroll-dot {
+      animation: gtaScrollBounce 1.5s ease-in-out infinite;
+    }
+    @keyframes gtaScrollBounce {
+      0%, 100% { transform: translateY(0); opacity: 1; }
+      50% { transform: translateY(8px); opacity: 0.3; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .lp-scroll-dot { animation: none !important; }
+    }
+
+    /* ============================================
+       GTA / RETRO MISSION THEME
+    ============================================ */
+    .gta-hero {
+      background: #1a0b2e;
+    }
+    .gta-sunset {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, #2d1b4e 0%, #6b2d6b 30%, #d94f70 55%, #f08a3c 75%, #fbbf24 100%);
+      z-index: 0;
+    }
+    .gta-sunset--alt {
+      background: linear-gradient(180deg, #1a0b2e 0%, #4a1f5e 50%, #a83d6b 100%);
+    }
+    .gta-skyline {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 35%;
+      z-index: 1;
+      background:
+        linear-gradient(0deg, rgba(10,5,20,0.95) 0%, rgba(10,5,20,0.3) 100%),
+        repeating-linear-gradient(90deg, rgba(10,5,20,0.9) 0 40px, transparent 40px 60px);
+      clip-path: polygon(0% 100%, 0% 60%, 5% 60%, 5% 40%, 10% 40%, 10% 70%, 16% 70%, 16% 30%, 22% 30%, 22% 65%, 28% 65%, 28% 20%, 34% 20%, 34% 55%, 40% 55%, 40% 35%, 46% 35%, 46% 75%, 52% 75%, 52% 25%, 58% 25%, 58% 60%, 64% 60%, 64% 15%, 70% 15%, 70% 50%, 76% 50%, 76% 30%, 82% 30%, 82% 68%, 88% 68%, 88% 45%, 94% 45%, 94% 72%, 100% 72%, 100% 100%);
+    }
+
+    .gta-title {
+      font-family: 'Anton', 'Impact', 'Arial Black', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.01em;
+      color: #fff;
+      text-shadow: 3px 3px 0 rgba(0,0,0,0.35);
+    }
+    .gta-title-accent {
+      background: linear-gradient(90deg, #fbbf24, #f9a62d);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .gta-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 1rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.25);
+      backdrop-filter: blur(8px);
+    }
+    .gta-badge--static { background: rgba(249,166,45,0.15); color: #fbbf24; border-color: rgba(249,166,45,0.3); }
+    .gta-badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #fbbf24;
+      animation: gtaPulse 2s ease-in-out infinite;
+    }
+    @keyframes gtaPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+
+    .gta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 1rem 2rem;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #fbbf24, #f9a62d);
+      color: #1a0b2e;
+      font-family: 'Anton', 'Impact', sans-serif;
+      font-size: 1.05rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      box-shadow: 0 6px 0 #b9790f, 0 10px 24px rgba(0,0,0,0.3);
+      transition: transform 0.15s ease;
+    }
+    .gta-btn:hover {
+      transform: translateY(2px);
+      box-shadow: 0 4px 0 #b9790f, 0 8px 18px rgba(0,0,0,0.3);
+    }
+    .gta-btn--lg {
+      padding: 1.25rem 2.5rem;
+      font-size: 1.25rem;
+    }
+
+    .gta-widget-frame {
+      background: linear-gradient(135deg, #fbbf24, #ec4899, #8b5cf6);
+      border-radius: 20px;
+      padding: 4px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+
+    .gta-quest-tile {
+      text-align: center;
+      padding: 1.75rem 1.25rem;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .gta-quest-tile:hover {
+      transform: translateY(-4px);
+      border-color: rgba(249,166,45,0.4);
+    }
+
+    .gta-stat-chip {
+      padding: 1.5rem 1rem;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 16px;
+    }
+  </style>
+
+</BaseLayout>
