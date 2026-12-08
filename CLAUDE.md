@@ -18,8 +18,10 @@
 
 ## Brand
 
-- **Colors:** Navy `#1a3a5c`, Gold `#F9A630`, Blue `#50a7dd`
-- **Fonts:** DM Serif Display (headings, `font-heading`), DM Sans (body, `font-body`)
+- **Logo:** 2026 rebrand (July 2026) — tri-chevron "A" mountain mark, replacing the old headset/speech-bubble icon. Files in `public/brand/logos/` (`long_*` horizontal, `tall_*` vertical, `*_icon` symbol/favicon).
+- **Colors:** Navy `#15385f`, Gold `#f9a62d` (`gold-dark #d98a00` hover, `gold-light #fef6e8`), Blue `#51a6dc`. Source of truth is `tailwind.config.mjs` — verify there before trusting any other doc, including this one. (A newer orange-based palette (`#f59f26`) exists in some design-system references but has not been rolled out to this site; keep using gold here unless told otherwise.)
+- **Fonts:** Sora (headings, `font-heading`), Inter (body, `font-body`). Verify against `tailwind.config.mjs`'s `fontFamily` block.
+- **Service pillars:** **Staffline** (formerly Impact Assistants) — a dedicated full-time virtual staff member for one firm; always list first when naming both. **Frontline** (formerly Intake 360) — a 24/7 live intake team that answers and signs cases; never call it an answering service. A third pillar, **Backline**, exists in brand architecture only — it is not sold and should never appear in site copy or campaigns.
 - **Design tokens:** Dark premium aesthetic, grain-overlay textures, gold dividers, scroll reveal animations (`.reveal` class)
 
 ## Key Conventions

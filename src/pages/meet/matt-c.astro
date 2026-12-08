@@ -27,7 +27,7 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     <div class="grain-overlay"></div>
 
     <div class="container-wide relative z-10 py-16 lg:py-24">
-      <div class="grid md:grid-cols-2 gap-12 lg:gap-16 items-start">
+      <div class="grid md:grid-cols-[2fr_3fr] gap-12 lg:gap-16 items-start">
         <div class="reveal">
           <div class="mb-5">
             <span class="lp-pulse-badge">
@@ -221,7 +221,7 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     .lp-orb--2 {
       width: 450px;
       height: 450px;
-      background: radial-gradient(circle, rgba(249,166,45,0.25) 0%, rgba(249,166,45,0) 70%);
+      background: radial-gradient(circle, rgba(245,159,38,0.25) 0%, rgba(245,159,38,0) 70%);
       bottom: -15%;
       left: -8%;
     }
@@ -234,16 +234,16 @@ import BaseLayout from "@layouts/BaseLayout.astro";
       border-radius: 9999px;
       font-size: 0.75rem;
       font-weight: 600;
-      background: rgba(249,166,45,0.1);
-      color: #f9a62d;
-      border: 1px solid rgba(249,166,45,0.2);
+      background: rgba(245,159,38,0.1);
+      color: #f59f26;
+      border: 1px solid rgba(245,159,38,0.2);
       backdrop-filter: blur(8px);
     }
     .lp-pulse-dot {
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background: #f9a62d;
+      background: #f59f26;
       animation: lpPulse 2s ease-in-out infinite;
     }
     @keyframes lpPulse {
@@ -255,7 +255,7 @@ import BaseLayout from "@layouts/BaseLayout.astro";
     }
 
     .lp-widget-glow {
-      background: linear-gradient(135deg, rgba(249,166,45,0.3), rgba(81,166,220,0.3), rgba(249,166,45,0.3));
+      background: linear-gradient(135deg, rgba(245,159,38,0.3), rgba(81,166,220,0.3), rgba(245,159,38,0.3));
       background-size: 200% 200%;
       animation: lpGlow 4s ease-in-out infinite;
     }
@@ -269,7 +269,7 @@ import BaseLayout from "@layouts/BaseLayout.astro";
 
     .lp-rule-box {
       background: #fdf6ec;
-      border: 1px solid rgba(249,166,45,0.3);
+      border: 1px solid rgba(245,159,38,0.3);
       border-radius: 14px;
       padding: 1.5rem;
       text-align: center;
@@ -279,7 +279,7 @@ import BaseLayout from "@layouts/BaseLayout.astro";
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      color: #f9a62d;
+      color: #f59f26;
       margin-bottom: 0.375rem;
       display: block;
     }
@@ -292,8 +292,8 @@ import BaseLayout from "@layouts/BaseLayout.astro";
       border-radius: 16px;
     }
     .lp-stat-box--highlight {
-      background: linear-gradient(135deg, rgba(249,166,45,0.08), rgba(249,166,45,0.03));
-      border-color: rgba(249,166,45,0.3);
+      background: linear-gradient(135deg, rgba(245,159,38,0.08), rgba(245,159,38,0.03));
+      border-color: rgba(245,159,38,0.3);
     }
     .lp-stat-box-num {
       font-family: 'Sora', -apple-system, 'Segoe UI', sans-serif;
@@ -302,7 +302,7 @@ import BaseLayout from "@layouts/BaseLayout.astro";
       color: #fff;
       line-height: 1;
     }
-    .lp-stat-box-num--gold { color: #f9a62d; }
+    .lp-stat-box-num--gold { color: #f59f26; }
     .lp-stat-box-label {
       font-size: 0.8125rem;
       color: #9ca3af;
